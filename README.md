@@ -87,19 +87,19 @@ SynodTrade publishes its own track record. Every pipeline that trades an IBKR pa
 
 | Pipeline | Model | Return | Benchmark | Excess | Max drawdown | Sharpe | LLM cost |
 |:--|:--|--:|--:|--:|--:|--:|--:|
-| **arena_claude** | claude-haiku-5.5 | -5.68% | SPY -4.58% | -1.10% | -6.81% | -4.09 | $3.38 |
-| **arena_deepseek** | deepseek-v4.1-flash | -3.78% | SPY -4.58% | +0.80% | -6.92% | -2.61 | $5.71 |
-| **arena_glm** | glm-5.3-flashx | -2.26% | SPY -4.58% | +2.32% | -6.45% | -1.47 | $16.61 |
-| **arena_gpt** | gpt-6-luna | -2.96% | SPY -4.58% | +1.61% | -4.15% | -2.82 | — |
-| **arena_qwen** | qwen3.8-omni-flash | -4.70% | SPY -4.58% | -0.13% | -4.99% | -4.30 | $7.00 |
-| **arena_solo_claude** | claude-haiku-5.5 | -1.97% | SPY -4.58% | +2.61% | -7.00% | -1.07 | $0.98 |
-| **arena_solo_deepseek** | deepseek-v4.1-flash | -2.61% | SPY -4.58% | +1.97% | -5.09% | -1.90 | $1.41 |
-| **arena_solo_glm** | glm-5.3-flashx | -1.68% | SPY -4.58% | +2.90% | -6.72% | -0.91 | $5.22 |
-| **arena_solo_gpt** | gpt-6-luna | -0.60% | SPY -4.58% | +3.97% | -3.62% | -0.72 | — |
-| **arena_solo_qwen** | qwen3.8-omni-flash | -0.09% | SPY -4.58% | +4.49% | -1.33% | -0.22 | $1.15 |
-| **demo_all_modules** | deepseek-chat | -7.35% | SPY -6.29% | -1.06% | -10.08% | -4.71 | — |
+| **arena_claude** | claude-haiku-5.5 | -5.68% | SPY -4.72% | -0.95% | -6.81% | -3.75 | $3.83 |
+| **arena_deepseek** | deepseek-v4.1-flash | -3.55% | SPY -4.72% | +1.17% | -6.92% | -2.13 | $6.68 |
+| **arena_glm** | glm-5.3-flashx | -1.69% | SPY -4.72% | +3.03% | -6.45% | -0.93 | $20.11 |
+| **arena_gpt** | gpt-6-luna | -3.39% | SPY -4.72% | +1.33% | -4.15% | -3.00 | — |
+| **arena_qwen** | qwen3.8-omni-flash | -4.67% | SPY -4.72% | +0.06% | -5.07% | -3.89 | $8.04 |
+| **arena_solo_claude** | claude-haiku-5.5 | -2.09% | SPY -4.72% | +2.63% | -7.00% | -0.97 | $1.17 |
+| **arena_solo_deepseek** | deepseek-v4.1-flash | -2.47% | SPY -4.72% | +2.25% | -5.09% | -1.53 | $1.72 |
+| **arena_solo_glm** | glm-5.3-flashx | -2.09% | SPY -4.72% | +2.64% | -6.72% | -1.00 | $6.17 |
+| **arena_solo_gpt** | gpt-6-luna | -0.35% | SPY -4.72% | +4.37% | -3.62% | -0.33 | — |
+| **arena_solo_qwen** | qwen3.8-omni-flash | +0.21% | SPY -4.72% | +4.93% | -1.74% | 0.36 | $1.45 |
+| **demo_all_modules** | deepseek-chat | -7.49% | SPY -6.44% | -1.05% | -10.08% | -4.33 | — |
 
-<sub>Paper trading on IBKR · updated 2026-11-30 · [details, methodology and raw data](benchmark/README.md)</sub>
+<sub>Paper trading on IBKR · updated 2026-12-06 · [details, methodology and raw data](benchmark/README.md)</sub>
 <!-- benchmark:end -->
 
 ## 🚀 Quick start

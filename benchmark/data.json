@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-06",
  "kind": "paper-trading benchmark",
  "pipelines": [
   {
@@ -13,32 +13,32 @@
    ],
    "llm": {
     "total": {
-     "calls": 3615,
-     "input_tokens": 19802528,
-     "output_tokens": 2794563,
+     "calls": 4077,
+     "input_tokens": 22505540,
+     "output_tokens": 3158214,
      "cache_read_tokens": 0,
      "cache_write_tokens": 0,
-     "cost_usd": 3.3775,
+     "cost_usd": 3.8297,
      "unpriced": []
     },
     "last_7_days": {
-     "calls": 397,
-     "input_tokens": 2310137,
-     "output_tokens": 308082,
+     "calls": 462,
+     "input_tokens": 2703012,
+     "output_tokens": 363651,
      "cache_read_tokens": 0,
      "cache_write_tokens": 0,
-     "cost_usd": 0.3851,
+     "cost_usd": 0.4521,
      "unpriced": []
     }
    },
    "metrics": {
-    "days": 29,
-    "total_return": -0.056799652139999934,
-    "benchmark_return": -0.045764821487061846,
-    "excess_return": -0.011034830652938088,
+    "days": 34,
+    "total_return": -0.056754052139999955,
+    "benchmark_return": -0.047232230592859414,
+    "excess_return": -0.009521821547140541,
     "cagr": null,
-    "volatility": 0.12246088184388303,
-    "sharpe": -4.085619827062471,
+    "volatility": 0.11363626524332737,
+    "sharpe": -3.7520058639566645,
     "max_drawdown": -0.06809557283641987,
     "benchmark_max_drawdown": -0.10772355094490949,
     "win_rate": 0.0
@@ -51,7 +51,7 @@
     "realized_pnl": -5846.1,
     "commissions": 27.5,
     "open_positions": 2,
-    "invested": 0.1365
+    "invested": 0.1366
    },
    "series": [
     {
@@ -263,6 +263,41 @@
      "return": -0.0568,
      "benchmark_close": 728.32,
      "benchmark_return": -0.045765
+    },
+    {
+     "date": "2026-11-30",
+     "nav": 94278.36,
+     "return": -0.057216,
+     "benchmark_close": 732.92,
+     "benchmark_return": -0.039738
+    },
+    {
+     "date": "2026-12-01",
+     "nav": 94196.73,
+     "return": -0.058033,
+     "benchmark_close": 739.05,
+     "benchmark_return": -0.031707
+    },
+    {
+     "date": "2026-12-02",
+     "nav": 94423.9,
+     "return": -0.055761,
+     "benchmark_close": 738.86,
+     "benchmark_return": -0.031955
+    },
+    {
+     "date": "2026-12-03",
+     "nav": 94331.18,
+     "return": -0.056688,
+     "benchmark_close": 739.18,
+     "benchmark_return": -0.031536
+    },
+    {
+     "date": "2026-12-04",
+     "nav": 94324.59,
+     "return": -0.056754,
+     "benchmark_close": 727.2,
+     "benchmark_return": -0.047232
     }
    ]
   },
@@ -277,45 +312,45 @@
    ],
    "llm": {
     "total": {
-     "calls": 4762,
-     "input_tokens": 19149678,
-     "output_tokens": 4850239,
-     "cache_read_tokens": 492805,
+     "calls": 5576,
+     "input_tokens": 22483967,
+     "output_tokens": 5648270,
+     "cache_read_tokens": 548202,
      "cache_write_tokens": 0,
-     "cost_usd": 5.7102,
+     "cost_usd": 6.681,
      "unpriced": []
     },
     "last_7_days": {
-     "calls": 677,
-     "input_tokens": 2785032,
-     "output_tokens": 690874,
-     "cache_read_tokens": 61339,
+     "calls": 814,
+     "input_tokens": 3334289,
+     "output_tokens": 798031,
+     "cache_read_tokens": 55397,
      "cache_write_tokens": 0,
-     "cost_usd": 0.8233,
+     "cost_usd": 0.9708,
      "unpriced": []
     }
    },
    "metrics": {
-    "days": 29,
-    "total_return": -0.03779158689999995,
-    "benchmark_return": -0.045764821487061846,
-    "excess_return": 0.007973234587061895,
+    "days": 34,
+    "total_return": -0.03554888795000011,
+    "benchmark_return": -0.047232230592859414,
+    "excess_return": 0.011683342642859307,
     "cagr": null,
-    "volatility": 0.1254353638920808,
-    "sharpe": -2.6062947026069967,
+    "volatility": 0.12261057288237291,
+    "sharpe": -2.1272417582213246,
     "max_drawdown": -0.06917587214867105,
     "benchmark_max_drawdown": -0.10772355094490949,
     "win_rate": 0.10526315789473684
    },
    "stats": {
-    "fills": 74,
-    "buys": 36,
+    "fills": 78,
+    "buys": 40,
     "sells": 38,
     "winning_sells": 4,
     "realized_pnl": -4854.51,
-    "commissions": 75.5,
-    "open_positions": 6,
-    "invested": 0.7828
+    "commissions": 79.5,
+    "open_positions": 8,
+    "invested": 0.8798
    },
    "series": [
     {
@@ -523,10 +558,45 @@
     },
     {
      "date": "2026-11-27",
-     "nav": 96220.84,
-     "return": -0.037792,
+     "nav": 96190.84,
+     "return": -0.038092,
      "benchmark_close": 728.32,
      "benchmark_return": -0.045765
+    },
+    {
+     "date": "2026-11-30",
+     "nav": 95943.15,
+     "return": -0.040568,
+     "benchmark_close": 732.92,
+     "benchmark_return": -0.039738
+    },
+    {
+     "date": "2026-12-01",
+     "nav": 95665.68,
+     "return": -0.043343,
+     "benchmark_close": 739.05,
+     "benchmark_return": -0.031707
+    },
+    {
+     "date": "2026-12-02",
+     "nav": 96828.43,
+     "return": -0.031716,
+     "benchmark_close": 738.86,
+     "benchmark_return": -0.031955
+    },
+    {
+     "date": "2026-12-03",
+     "nav": 96200.46,
+     "return": -0.037995,
+     "benchmark_close": 739.18,
+     "benchmark_return": -0.031536
+    },
+    {
+     "date": "2026-12-04",
+     "nav": 96445.11,
+     "return": -0.035549,
+     "benchmark_close": 727.2,
+     "benchmark_return": -0.047232
     }
    ]
   },
@@ -541,45 +611,45 @@
    ],
    "llm": {
     "total": {
-     "calls": 4763,
-     "input_tokens": 19762629,
-     "output_tokens": 7931088,
-     "cache_read_tokens": 2197056,
+     "calls": 5815,
+     "input_tokens": 23980932,
+     "output_tokens": 9535282,
+     "cache_read_tokens": 2449920,
      "cache_write_tokens": 0,
-     "cost_usd": 16.6109,
+     "cost_usd": 20.1061,
      "unpriced": []
     },
     "last_7_days": {
-     "calls": 869,
-     "input_tokens": 3486954,
-     "output_tokens": 1417516,
-     "cache_read_tokens": 223552,
+     "calls": 1052,
+     "input_tokens": 4218303,
+     "output_tokens": 1604194,
+     "cache_read_tokens": 252864,
      "cache_write_tokens": 0,
-     "cost_usd": 2.9995,
+     "cost_usd": 3.4952,
      "unpriced": []
     }
    },
    "metrics": {
-    "days": 29,
-    "total_return": -0.022607884729999972,
-    "benchmark_return": -0.045764821487061846,
-    "excess_return": 0.023156936757061874,
+    "days": 34,
+    "total_return": -0.01694346596999996,
+    "benchmark_return": -0.047232230592859414,
+    "excess_return": 0.030288764622859454,
     "cagr": null,
-    "volatility": 0.12970562301736,
-    "sharpe": -1.4688411881516388,
+    "volatility": 0.12774514212912286,
+    "sharpe": -0.9293197452818855,
     "max_drawdown": -0.06448407236487375,
     "benchmark_max_drawdown": -0.10772355094490949,
     "win_rate": 0.0
    },
    "stats": {
-    "fills": 70,
-    "buys": 34,
-    "sells": 36,
+    "fills": 74,
+    "buys": 37,
+    "sells": 37,
     "winning_sells": 0,
-    "realized_pnl": -5499.25,
-    "commissions": 71.66,
+    "realized_pnl": -5764.37,
+    "commissions": 75.82,
     "open_positions": 8,
-    "invested": 0.8849
+    "invested": 0.8701
    },
    "series": [
     {
@@ -787,10 +857,45 @@
     },
     {
      "date": "2026-11-27",
-     "nav": 97739.21,
-     "return": -0.022608,
+     "nav": 97707.26,
+     "return": -0.022927,
      "benchmark_close": 728.32,
      "benchmark_return": -0.045765
+    },
+    {
+     "date": "2026-11-30",
+     "nav": 97551.43,
+     "return": -0.024486,
+     "benchmark_close": 732.92,
+     "benchmark_return": -0.039738
+    },
+    {
+     "date": "2026-12-01",
+     "nav": 97168.34,
+     "return": -0.028317,
+     "benchmark_close": 739.05,
+     "benchmark_return": -0.031707
+    },
+    {
+     "date": "2026-12-02",
+     "nav": 98482.49,
+     "return": -0.015175,
+     "benchmark_close": 738.86,
+     "benchmark_return": -0.031955
+    },
+    {
+     "date": "2026-12-03",
+     "nav": 97855.12,
+     "return": -0.021449,
+     "benchmark_close": 739.18,
+     "benchmark_return": -0.031536
+    },
+    {
+     "date": "2026-12-04",
+     "nav": 98305.65,
+     "return": -0.016943,
+     "benchmark_close": 727.2,
+     "benchmark_return": -0.047232
     }
    ]
   },
@@ -805,9 +910,9 @@
    ],
    "llm": {
     "total": {
-     "calls": 3835,
-     "input_tokens": 14056457,
-     "output_tokens": 1643561,
+     "calls": 4400,
+     "input_tokens": 16362323,
+     "output_tokens": 1882215,
      "cache_read_tokens": 17244,
      "cache_write_tokens": 0,
      "cost_usd": null,
@@ -816,23 +921,23 @@
      ]
     },
     "last_7_days": {
-     "calls": 366,
-     "input_tokens": 1507850,
-     "output_tokens": 161935,
+     "calls": 565,
+     "input_tokens": 2305866,
+     "output_tokens": 238654,
      "cache_read_tokens": 0,
      "cache_write_tokens": 0,
-     "cost_usd": 0.2318,
+     "cost_usd": 0.3499,
      "unpriced": []
     }
    },
    "metrics": {
-    "days": 29,
-    "total_return": -0.02964875545000001,
-    "benchmark_return": -0.045764821487061846,
-    "excess_return": 0.016116066037061838,
+    "days": 34,
+    "total_return": -0.033911255450000066,
+    "benchmark_return": -0.047232230592859414,
+    "excess_return": 0.013320975142859348,
     "cagr": null,
-    "volatility": 0.091111817693364,
-    "sharpe": -2.8247523702423765,
+    "volatility": 0.08398478497237351,
+    "sharpe": -3.002101804253494,
     "max_drawdown": -0.041500452196762905,
     "benchmark_max_drawdown": -0.10772355094490949,
     "win_rate": 0.10526315789473684
@@ -845,7 +950,7 @@
     "realized_pnl": -3438.49,
     "commissions": 27.12,
     "open_positions": 1,
-    "invested": 0.1145
+    "invested": 0.1106
    },
    "series": [
     {
@@ -1057,6 +1162,41 @@
      "return": -0.029649,
      "benchmark_close": 728.32,
      "benchmark_return": -0.045765
+    },
+    {
+     "date": "2026-11-30",
+     "nav": 96894.38,
+     "return": -0.031056,
+     "benchmark_close": 732.92,
+     "benchmark_return": -0.039738
+    },
+    {
+     "date": "2026-12-01",
+     "nav": 96807.27,
+     "return": -0.031927,
+     "benchmark_close": 739.05,
+     "benchmark_return": -0.031707
+    },
+    {
+     "date": "2026-12-02",
+     "nav": 96799.83,
+     "return": -0.032002,
+     "benchmark_close": 738.86,
+     "benchmark_return": -0.031955
+    },
+    {
+     "date": "2026-12-03",
+     "nav": 96672.73,
+     "return": -0.033273,
+     "benchmark_close": 739.18,
+     "benchmark_return": -0.031536
+    },
+    {
+     "date": "2026-12-04",
+     "nav": 96608.87,
+     "return": -0.033911,
+     "benchmark_close": 727.2,
+     "benchmark_return": -0.047232
     }
    ]
   },
@@ -1071,45 +1211,45 @@
    ],
    "llm": {
     "total": {
-     "calls": 4080,
-     "input_tokens": 18416845,
-     "output_tokens": 9163270,
+     "calls": 4846,
+     "input_tokens": 22056807,
+     "output_tokens": 10221092,
      "cache_read_tokens": 553728,
      "cache_write_tokens": 0,
-     "cost_usd": 6.9951,
+     "cost_usd": 8.0382,
      "unpriced": []
     },
     "last_7_days": {
-     "calls": 510,
-     "input_tokens": 2451839,
-     "output_tokens": 703125,
+     "calls": 766,
+     "input_tokens": 3639962,
+     "output_tokens": 1057822,
      "cache_read_tokens": 0,
      "cache_write_tokens": 0,
-     "cost_usd": 0.6982,
+     "cost_usd": 1.0432,
      "unpriced": []
     }
    },
    "metrics": {
-    "days": 29,
-    "total_return": -0.04701739060999999,
-    "benchmark_return": -0.045764821487061846,
-    "excess_return": -0.0012525691229381408,
+    "days": 34,
+    "total_return": -0.046654495770000026,
+    "benchmark_return": -0.047232230592859414,
+    "excess_return": 0.0005777348228593882,
     "cagr": null,
-    "volatility": 0.09621240087029599,
-    "sharpe": -4.299255640090856,
-    "max_drawdown": -0.04994136825782047,
+    "volatility": 0.0899294256510603,
+    "sharpe": -3.891092472846504,
+    "max_drawdown": -0.050718516368561284,
     "benchmark_max_drawdown": -0.10772355094490949,
     "win_rate": 0.07692307692307693
    },
    "stats": {
-    "fills": 37,
-    "buys": 11,
+    "fills": 41,
+    "buys": 15,
     "sells": 26,
     "winning_sells": 2,
     "realized_pnl": -4792.36,
-    "commissions": 38.83,
-    "open_positions": 1,
-    "invested": 0.126
+    "commissions": 42.83,
+    "open_positions": 5,
+    "invested": 0.532
    },
    "series": [
     {
@@ -1321,6 +1461,41 @@
      "return": -0.047017,
      "benchmark_close": 728.32,
      "benchmark_return": -0.045765
+    },
+    {
+     "date": "2026-11-30",
+     "nav": 95240.84,
+     "return": -0.047592,
+     "benchmark_close": 732.92,
+     "benchmark_return": -0.039738
+    },
+    {
+     "date": "2026-12-01",
+     "nav": 95182.5,
+     "return": -0.048175,
+     "benchmark_close": 739.05,
+     "benchmark_return": -0.031707
+    },
+    {
+     "date": "2026-12-02",
+     "nav": 95402.32,
+     "return": -0.045977,
+     "benchmark_close": 738.86,
+     "benchmark_return": -0.031955
+    },
+    {
+     "date": "2026-12-03",
+     "nav": 95138.77,
+     "return": -0.048612,
+     "benchmark_close": 739.18,
+     "benchmark_return": -0.031536
+    },
+    {
+     "date": "2026-12-04",
+     "nav": 95334.55,
+     "return": -0.046654,
+     "benchmark_close": 727.2,
+     "benchmark_return": -0.047232
     }
    ]
   },
@@ -1335,45 +1510,45 @@
    ],
    "llm": {
     "total": {
-     "calls": 1270,
-     "input_tokens": 5274363,
-     "output_tokens": 901953,
+     "calls": 1516,
+     "input_tokens": 6305570,
+     "output_tokens": 1072487,
      "cache_read_tokens": 0,
      "cache_write_tokens": 0,
-     "cost_usd": 0.9784,
+     "cost_usd": 1.1668,
      "unpriced": []
     },
     "last_7_days": {
-     "calls": 199,
-     "input_tokens": 830092,
-     "output_tokens": 134346,
+     "calls": 246,
+     "input_tokens": 1031207,
+     "output_tokens": 170534,
      "cache_read_tokens": 0,
      "cache_write_tokens": 0,
-     "cost_usd": 0.1502,
+     "cost_usd": 0.1884,
      "unpriced": []
     }
    },
    "metrics": {
-    "days": 29,
-    "total_return": -0.01965025731000003,
-    "benchmark_return": -0.045764821487061846,
-    "excess_return": 0.026114564177061816,
+    "days": 34,
+    "total_return": -0.020944153190000092,
+    "benchmark_return": -0.047232230592859414,
+    "excess_return": 0.026288077402859322,
     "cagr": null,
-    "volatility": 0.1505700312777618,
-    "sharpe": -1.0721732945961682,
+    "volatility": 0.14985908597601347,
+    "sharpe": -0.9737770003739502,
     "max_drawdown": -0.0699755903506113,
     "benchmark_max_drawdown": -0.10772355094490949,
     "win_rate": 0.0
    },
    "stats": {
-    "fills": 40,
-    "buys": 27,
-    "sells": 13,
+    "fills": 46,
+    "buys": 31,
+    "sells": 15,
     "winning_sells": 0,
-    "realized_pnl": -3779.47,
-    "commissions": 40.7,
-    "open_positions": 7,
-    "invested": 0.8943
+    "realized_pnl": -4156.54,
+    "commissions": 45.75,
+    "open_positions": 8,
+    "invested": 0.8822
    },
    "series": [
     {
@@ -1585,6 +1760,41 @@
      "return": -0.01965,
      "benchmark_close": 728.32,
      "benchmark_return": -0.045765
+    },
+    {
+     "date": "2026-11-30",
+     "nav": 97333.7,
+     "return": -0.026663,
+     "benchmark_close": 732.92,
+     "benchmark_return": -0.039738
+    },
+    {
+     "date": "2026-12-01",
+     "nav": 96614.22,
+     "return": -0.033858,
+     "benchmark_close": 739.05,
+     "benchmark_return": -0.031707
+    },
+    {
+     "date": "2026-12-02",
+     "nav": 98056.01,
+     "return": -0.01944,
+     "benchmark_close": 738.86,
+     "benchmark_return": -0.031955
+    },
+    {
+     "date": "2026-12-03",
+     "nav": 97318.91,
+     "return": -0.026811,
+     "benchmark_close": 739.18,
+     "benchmark_return": -0.031536
+    },
+    {
+     "date": "2026-12-04",
+     "nav": 97905.58,
+     "return": -0.020944,
+     "benchmark_close": 727.2,
+     "benchmark_return": -0.047232
     }
    ]
   },
@@ -1599,45 +1809,45 @@
    ],
    "llm": {
     "total": {
-     "calls": 1300,
-     "input_tokens": 3997510,
-     "output_tokens": 1387141,
-     "cache_read_tokens": 130255,
+     "calls": 1598,
+     "input_tokens": 4921364,
+     "output_tokens": 1678756,
+     "cache_read_tokens": 160256,
      "cache_write_tokens": 0,
-     "cost_usd": 1.4128,
+     "cost_usd": 1.7219,
      "unpriced": []
     },
     "last_7_days": {
-     "calls": 184,
-     "input_tokens": 575256,
-     "output_tokens": 202059,
-     "cache_read_tokens": 20555,
+     "calls": 298,
+     "input_tokens": 923854,
+     "output_tokens": 291615,
+     "cache_read_tokens": 30001,
      "cache_write_tokens": 0,
-     "cost_usd": 0.2045,
+     "cost_usd": 0.3091,
      "unpriced": []
     }
    },
    "metrics": {
-    "days": 29,
-    "total_return": -0.026097181999999997,
-    "benchmark_return": -0.045764821487061846,
-    "excess_return": 0.01966763948706185,
+    "days": 34,
+    "total_return": -0.024741083470000036,
+    "benchmark_return": -0.047232230592859414,
+    "excess_return": 0.02249114712285938,
     "cagr": null,
-    "volatility": 0.11712273110984876,
-    "sharpe": -1.904325650027571,
+    "volatility": 0.11679913275134701,
+    "sharpe": -1.532360834436699,
     "max_drawdown": -0.05092694017814303,
     "benchmark_max_drawdown": -0.10772355094490949,
     "win_rate": 0.15
    },
    "stats": {
-    "fills": 41,
-    "buys": 21,
+    "fills": 48,
+    "buys": 28,
     "sells": 20,
     "winning_sells": 3,
     "realized_pnl": -4110.49,
-    "commissions": 40.17,
-    "open_positions": 7,
-    "invested": 0.6887
+    "commissions": 47.17,
+    "open_positions": 8,
+    "invested": 0.889
    },
    "series": [
     {
@@ -1845,10 +2055,45 @@
     },
     {
      "date": "2026-11-27",
-     "nav": 97390.28,
-     "return": -0.026097,
+     "nav": 97372.44,
+     "return": -0.026276,
      "benchmark_close": 728.32,
      "benchmark_return": -0.045765
+    },
+    {
+     "date": "2026-11-30",
+     "nav": 96895.0,
+     "return": -0.03105,
+     "benchmark_close": 732.92,
+     "benchmark_return": -0.039738
+    },
+    {
+     "date": "2026-12-01",
+     "nav": 96318.54,
+     "return": -0.036815,
+     "benchmark_close": 739.05,
+     "benchmark_return": -0.031707
+    },
+    {
+     "date": "2026-12-02",
+     "nav": 97418.28,
+     "return": -0.025817,
+     "benchmark_close": 738.86,
+     "benchmark_return": -0.031955
+    },
+    {
+     "date": "2026-12-03",
+     "nav": 96908.2,
+     "return": -0.030918,
+     "benchmark_close": 739.18,
+     "benchmark_return": -0.031536
+    },
+    {
+     "date": "2026-12-04",
+     "nav": 97525.89,
+     "return": -0.024741,
+     "benchmark_close": 727.2,
+     "benchmark_return": -0.047232
     }
    ]
   },
@@ -1863,32 +2108,32 @@
    ],
    "llm": {
     "total": {
-     "calls": 1781,
-     "input_tokens": 5568239,
-     "output_tokens": 2663181,
-     "cache_read_tokens": 619712,
+     "calls": 2133,
+     "input_tokens": 6662348,
+     "output_tokens": 3128486,
+     "cache_read_tokens": 741760,
      "cache_write_tokens": 0,
-     "cost_usd": 5.2157,
+     "cost_usd": 6.168,
      "unpriced": []
     },
     "last_7_days": {
-     "calls": 275,
-     "input_tokens": 855865,
-     "output_tokens": 401256,
-     "cache_read_tokens": 56384,
+     "calls": 352,
+     "input_tokens": 1094109,
+     "output_tokens": 465305,
+     "cache_read_tokens": 122048,
      "cache_write_tokens": 0,
-     "cost_usd": 0.8025,
+     "cost_usd": 0.9523,
      "unpriced": []
     }
    },
    "metrics": {
-    "days": 29,
-    "total_return": -0.016783458680000085,
-    "benchmark_return": -0.045764821487061846,
-    "excess_return": 0.02898136280706176,
+    "days": 34,
+    "total_return": -0.020850558679999964,
+    "benchmark_return": -0.047232230592859414,
+    "excess_return": 0.02638167191285945,
     "cagr": null,
-    "volatility": 0.14911289544471462,
-    "sharpe": -0.9140805068870668,
+    "volatility": 0.14584099208130016,
+    "sharpe": -0.9997333729955399,
     "max_drawdown": -0.06717885425181547,
     "benchmark_max_drawdown": -0.10772355094490949,
     "win_rate": 0.0
@@ -1901,7 +2146,7 @@
     "realized_pnl": -4338.98,
     "commissions": 55.59,
     "open_positions": 11,
-    "invested": 0.9014
+    "invested": 0.901
    },
    "series": [
     {
@@ -2109,10 +2354,45 @@
     },
     {
      "date": "2026-11-27",
-     "nav": 98321.65,
-     "return": -0.016783,
+     "nav": 98277.78,
+     "return": -0.017222,
      "benchmark_close": 728.32,
      "benchmark_return": -0.045765
+    },
+    {
+     "date": "2026-11-30",
+     "nav": 97887.91,
+     "return": -0.021121,
+     "benchmark_close": 732.92,
+     "benchmark_return": -0.039738
+    },
+    {
+     "date": "2026-12-01",
+     "nav": 96832.59,
+     "return": -0.031674,
+     "benchmark_close": 739.05,
+     "benchmark_return": -0.031707
+    },
+    {
+     "date": "2026-12-02",
+     "nav": 97901.44,
+     "return": -0.020986,
+     "benchmark_close": 738.86,
+     "benchmark_return": -0.031955
+    },
+    {
+     "date": "2026-12-03",
+     "nav": 97337.13,
+     "return": -0.026629,
+     "benchmark_close": 739.18,
+     "benchmark_return": -0.031536
+    },
+    {
+     "date": "2026-12-04",
+     "nav": 97914.94,
+     "return": -0.020851,
+     "benchmark_close": 727.2,
+     "benchmark_return": -0.047232
     }
    ]
   },
@@ -2127,9 +2407,9 @@
    ],
    "llm": {
     "total": {
-     "calls": 1320,
-     "input_tokens": 3863228,
-     "output_tokens": 522450,
+     "calls": 1549,
+     "input_tokens": 4548622,
+     "output_tokens": 613574,
      "cache_read_tokens": 0,
      "cache_write_tokens": 0,
      "cost_usd": null,
@@ -2138,36 +2418,36 @@
      ]
     },
     "last_7_days": {
-     "calls": 118,
-     "input_tokens": 385084,
-     "output_tokens": 48523,
+     "calls": 229,
+     "input_tokens": 685394,
+     "output_tokens": 91124,
      "cache_read_tokens": 0,
      "cache_write_tokens": 0,
-     "cost_usd": 0.0628,
+     "cost_usd": 0.1141,
      "unpriced": []
     }
    },
    "metrics": {
-    "days": 29,
-    "total_return": -0.006038473260000066,
-    "benchmark_return": -0.045764821487061846,
-    "excess_return": 0.03972634822706178,
+    "days": 34,
+    "total_return": -0.0035036756300000915,
+    "benchmark_return": -0.047232230592859414,
+    "excess_return": 0.04372855496285932,
     "cagr": null,
-    "volatility": 0.06952272493505682,
-    "sharpe": -0.7233744112893588,
+    "volatility": 0.07051382334962605,
+    "sharpe": -0.33466793797857874,
     "max_drawdown": -0.03624036347739923,
     "benchmark_max_drawdown": -0.10772355094490949,
     "win_rate": 0.0
    },
    "stats": {
-    "fills": 17,
-    "buys": 6,
+    "fills": 22,
+    "buys": 11,
     "sells": 11,
     "winning_sells": 0,
     "realized_pnl": -923.33,
-    "commissions": 17.29,
-    "open_positions": 5,
-    "invested": 0.522
+    "commissions": 22.29,
+    "open_positions": 8,
+    "invested": 0.7765
    },
    "series": [
     {
@@ -2379,6 +2659,41 @@
      "return": -0.006038,
      "benchmark_close": 728.32,
      "benchmark_return": -0.045765
+    },
+    {
+     "date": "2026-11-30",
+     "nav": 99311.24,
+     "return": -0.006888,
+     "benchmark_close": 732.92,
+     "benchmark_return": -0.039738
+    },
+    {
+     "date": "2026-12-01",
+     "nav": 99232.57,
+     "return": -0.007674,
+     "benchmark_close": 739.05,
+     "benchmark_return": -0.031707
+    },
+    {
+     "date": "2026-12-02",
+     "nav": 99989.78,
+     "return": -0.000102,
+     "benchmark_close": 738.86,
+     "benchmark_return": -0.031955
+    },
+    {
+     "date": "2026-12-03",
+     "nav": 99331.32,
+     "return": -0.006687,
+     "benchmark_close": 739.18,
+     "benchmark_return": -0.031536
+    },
+    {
+     "date": "2026-12-04",
+     "nav": 99649.63,
+     "return": -0.003504,
+     "benchmark_close": 727.2,
+     "benchmark_return": -0.047232
     }
    ]
   },
@@ -2393,45 +2708,45 @@
    ],
    "llm": {
     "total": {
-     "calls": 836,
-     "input_tokens": 2978261,
-     "output_tokens": 1515084,
+     "calls": 1105,
+     "input_tokens": 3934163,
+     "output_tokens": 1852288,
      "cache_read_tokens": 44800,
      "cache_write_tokens": 0,
-     "cost_usd": 1.1528,
+     "cost_usd": 1.4547,
      "unpriced": []
     },
     "last_7_days": {
-     "calls": 211,
-     "input_tokens": 760765,
-     "output_tokens": 288607,
+     "calls": 269,
+     "input_tokens": 955902,
+     "output_tokens": 337204,
      "cache_read_tokens": 0,
      "cache_write_tokens": 0,
-     "cost_usd": 0.2498,
+     "cost_usd": 0.3019,
      "unpriced": []
     }
    },
    "metrics": {
-    "days": 29,
-    "total_return": -0.0008858086699999879,
-    "benchmark_return": -0.045764821487061846,
-    "excess_return": 0.04487901281706186,
+    "days": 34,
+    "total_return": 0.0020730176699998992,
+    "benchmark_return": -0.047232230592859414,
+    "excess_return": 0.049305248262859314,
     "cagr": null,
-    "volatility": 0.033160280420445006,
-    "sharpe": -0.21621629550760185,
-    "max_drawdown": -0.013298812647473901,
+    "volatility": 0.04510568009591241,
+    "sharpe": 0.36213720528504173,
+    "max_drawdown": -0.017435625934565713,
     "benchmark_max_drawdown": -0.10772355094490949,
-    "win_rate": 0.2
+    "win_rate": 0.14285714285714285
    },
    "stats": {
-    "fills": 12,
+    "fills": 14,
     "buys": 7,
-    "sells": 5,
+    "sells": 7,
     "winning_sells": 1,
-    "realized_pnl": -168.92,
-    "commissions": 12.39,
+    "realized_pnl": -313.06,
+    "commissions": 14.54,
     "open_positions": 6,
-    "invested": 0.5534
+    "invested": 0.4834
    },
    "series": [
     {
@@ -2639,10 +2954,45 @@
     },
     {
      "date": "2026-11-27",
-     "nav": 99911.42,
-     "return": -0.000886,
+     "nav": 99864.66,
+     "return": -0.001353,
      "benchmark_close": 728.32,
      "benchmark_return": -0.045765
+    },
+    {
+     "date": "2026-11-30",
+     "nav": 99425.54,
+     "return": -0.005745,
+     "benchmark_close": 732.92,
+     "benchmark_return": -0.039738
+    },
+    {
+     "date": "2026-12-01",
+     "nav": 99085.02,
+     "return": -0.00915,
+     "benchmark_close": 739.05,
+     "benchmark_return": -0.031707
+    },
+    {
+     "date": "2026-12-02",
+     "nav": 100088.93,
+     "return": 0.000889,
+     "benchmark_close": 738.86,
+     "benchmark_return": -0.031955
+    },
+    {
+     "date": "2026-12-03",
+     "nav": 99906.03,
+     "return": -0.00094,
+     "benchmark_close": 739.18,
+     "benchmark_return": -0.031536
+    },
+    {
+     "date": "2026-12-04",
+     "nav": 100207.3,
+     "return": 0.002073,
+     "benchmark_close": 727.2,
+     "benchmark_return": -0.047232
     }
    ]
   },
@@ -2657,10 +3007,10 @@
    ],
    "llm": {
     "total": {
-     "calls": 7489,
-     "input_tokens": 29068501,
-     "output_tokens": 2333985,
-     "cache_read_tokens": 1852544,
+     "calls": 8232,
+     "input_tokens": 31953894,
+     "output_tokens": 2547388,
+     "cache_read_tokens": 2031616,
      "cache_write_tokens": 0,
      "cost_usd": null,
      "unpriced": [
@@ -2668,10 +3018,10 @@
      ]
     },
     "last_7_days": {
-     "calls": 837,
-     "input_tokens": 3274742,
-     "output_tokens": 248389,
-     "cache_read_tokens": 201600,
+     "calls": 743,
+     "input_tokens": 2885393,
+     "output_tokens": 213403,
+     "cache_read_tokens": 179072,
      "cache_write_tokens": 0,
      "cost_usd": null,
      "unpriced": [
@@ -2680,26 +3030,26 @@
     }
    },
    "metrics": {
-    "days": 36,
-    "total_return": -0.07353918269999993,
-    "benchmark_return": -0.06291654872494268,
-    "excess_return": -0.01062263397505725,
+    "days": 41,
+    "total_return": -0.07488177419999997,
+    "benchmark_return": -0.06435758215177168,
+    "excess_return": -0.010524192048228298,
     "cagr": null,
-    "volatility": 0.11206358045372654,
-    "sharpe": -4.711513011119568,
+    "volatility": 0.10899844901888348,
+    "sharpe": -4.331467532760257,
     "max_drawdown": -0.10083629261330551,
     "benchmark_max_drawdown": -0.1140038789062,
     "win_rate": 0.0
    },
    "stats": {
-    "fills": 52,
-    "buys": 23,
-    "sells": 29,
+    "fills": 54,
+    "buys": 24,
+    "sells": 30,
     "winning_sells": 0,
-    "realized_pnl": -884.99,
-    "commissions": 48.54,
+    "realized_pnl": -899.07,
+    "commissions": 50.55,
     "open_positions": 5,
-    "invested": 0.6113
+    "invested": 0.6415
    },
    "series": [
     {
@@ -2956,10 +3306,45 @@
     },
     {
      "date": "2026-11-27",
-     "nav": 9264.61,
-     "return": -0.073539,
+     "nav": 9259.96,
+     "return": -0.074004,
      "benchmark_close": 728.32,
      "benchmark_return": -0.062917
+    },
+    {
+     "date": "2026-11-30",
+     "nav": 9225.77,
+     "return": -0.077423,
+     "benchmark_close": 732.92,
+     "benchmark_return": -0.056998
+    },
+    {
+     "date": "2026-12-01",
+     "nav": 9193.4,
+     "return": -0.08066,
+     "benchmark_close": 739.05,
+     "benchmark_return": -0.049111
+    },
+    {
+     "date": "2026-12-02",
+     "nav": 9281.45,
+     "return": -0.071855,
+     "benchmark_close": 738.86,
+     "benchmark_return": -0.049355
+    },
+    {
+     "date": "2026-12-03",
+     "nav": 9247.14,
+     "return": -0.075286,
+     "benchmark_close": 739.18,
+     "benchmark_return": -0.048944
+    },
+    {
+     "date": "2026-12-04",
+     "nav": 9251.18,
+     "return": -0.074882,
+     "benchmark_close": 727.2,
+     "benchmark_return": -0.064358
     }
    ]
   }
